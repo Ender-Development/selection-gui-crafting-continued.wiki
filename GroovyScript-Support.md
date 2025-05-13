@@ -1,0 +1,1 @@
+This mod comes with GroovyScript support by default. The official documentation can be found on the [CleanroomMC Groovyscript Wiki](https://cleanroommc.com/groovy-script/mods/selectionguicrafting/).
