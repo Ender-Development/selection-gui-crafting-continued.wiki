@@ -1,0 +1,5 @@
+* [Overview](https://github.com/Ender-Development/selection-gui-crafting-continued/wiki)
+* [Crafttweaker Support](https://github.com/Ender-Development/selection-gui-crafting-continued/wiki/CraftTweaker-Support)
+  * [Categories](https://github.com/Ender-Development/selection-gui-crafting-continued/wiki/Categories)
+  * [Recipes](https://github.com/Ender-Development/selection-gui-crafting-continued/wiki/Recipes)
+* [GroovyScript Support](https://github.com/Ender-Development/selection-gui-crafting-continued/wiki/GroovyScript-Support)
