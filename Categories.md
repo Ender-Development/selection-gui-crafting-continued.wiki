@@ -103,7 +103,7 @@ mods.selectionguicrafting.category.categoryBuilder()
 
 <img width="521" height="465" alt="image" src="https://github.com/user-attachments/assets/34737011-efa7-4976-855f-0ce6e8f63fe1" />
 
-The example above creates a Category that, when a contenttweaker:chopped_oak item is held and right-clicked, looks like this. It changes the sound to breaking wood, doesn't create any particles, is queuable, and has certain background/border settings applied.
+The example above creates a Category that, when a contenttweaker:chopped_oak item is held and right-clicked, looks like this. It changes the sound to breaking wood, doesn't create any particles, is queuable, and has certain background/border settings applied. The recipe item "frame" is set to the selectioncrafting texture called "chest.png".
 
 Let's move on to [adding Recipes for your category](https://github.com/Ender-Development/selection-gui-crafting-continued/wiki/Recipes)!
 
