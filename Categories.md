@@ -17,6 +17,15 @@ mods.selectionguicrafting.category.categoryBuilder()
 .register();
 ```
 
+### Using .lang files to name your categories
+
+I recommend using Resource Loader to load/refresh/allow editing of the selectioncrafting:lang/en_us.lang file.
+For each category you make, you'll need an entry. The format is:
+
+`selectionguicrafting.category.[CategoryID].name=[Whatever you want to name it]`
+
+for example, `selectionguicrafting.category.category_flint.name=Primitive Flint Crafting` would name a category with the ID "category_flint" as Primitive Flint Crafting in-game.
+
 ### Category Item Trigger
 
 There are a few different ways to use triggers, with different optional parameters. The most common is with held items. You can use the command `/ct hand` to get the current held crafttweaker IItemStack item.
